@@ -1,29 +1,26 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Desktop } from "@/components/Desktop";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Your App" },
-      { name: "description", content: "Replace this with a one-sentence description of your app." },
-      { property: "og:title", content: "Your App" },
-      { property: "og:description", content: "Replace this with a one-sentence description of your app." },
+      { title: "Kali Web — Hacker Terminal Simulator" },
+      {
+        name: "description",
+        content:
+          "A Kali Linux–inspired in-browser hacker desktop with a fake shell, processes, filesystem, and tools like nmap, hydra, and hashcat.",
+      },
+      { property: "og:title", content: "Kali Web — Hacker Terminal Simulator" },
+      {
+        property: "og:description",
+        content:
+          "Boot into a themed Kali desktop in your browser. Run fake nmap, hydra, hashcat, and explore a simulated filesystem.",
+      },
     ],
   }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
-  return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
-  );
+  return <Desktop />;
 }
